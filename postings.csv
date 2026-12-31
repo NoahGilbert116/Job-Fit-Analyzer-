@@ -1,0 +1,31 @@
+posting_id,company,title,url,job_family,split
+1,Stitch Fix,Data Scientist,https://www.stitchfix.com/careers/jobs?gh_jid=8406513&gh_jid=8406513,data scientist,tune
+2,PrizePicks,Data Scientist - Revenue Analytics,https://prizepicks.com/position?gh_jid=8226840003,data scientist,tune
+3,State Street,"Agentic AI Builder, Officer - State Street Investment Management",https://statestreet.wd1.myworkdayjobs.com/Global/job/Boston-Massachusetts/Agentic-AI-Builder--Officer---State-Street-Investment-Management_R-794563,ML/AI engineer,tune
+4,Deepgram,People AI Operations Specialist,https://jobs.ashbyhq.com/Deepgram/dbf72159-6a8f-4825-ae7c-124cfda76de4,ML/AI engineer,tune
+5,CHANEL,"Specialist, Client Intelligence",https://www.builtinnyc.com/job/specialist-client-intelligence/12902002,data analyst,tune
+6,Gupta Media,Data Analyst I,https://gupta.bamboohr.com/careers/211,data analyst,tune
+7,Willow Wealth,Data Analyst,https://www.builtinnyc.com/job/data-analyst/13121558,data analyst,tune
+8,TP ICAP (Liquidnet),Business Management & Analytics Analyst,https://www.builtinnyc.com/job/business-management-analytics-analyst/12507491,business analyst,tune
+9,S&P Global,"Product Analyst, Fixed Income Pricing",https://spgi.wd5.myworkdayjobs.com/SPGI_Careers/job/New-York-NY/Product-Analyst--Fixed-Income-Pricing_333208-1,product analyst,tune
+10,AlphaSights,"Analyst, Surveys",https://www.builtinnyc.com/job/analyst-surveys/12272528,research analyst,tune
+11,Solace,Data Scientist,https://jobs.ashbyhq.com/Solace/9dc2497a-d836-4331-9040-3d9108be8563,data scientist,test
+12,FanDuel,Data Scientist (All Levels),https://www.fanduel.careers/open-positions?gh_jid=8471896,data scientist,test
+13,Wayfair,Data Scientist I,https://www.wayfair.com/careers/job/data-scientist-i/2-10077,data scientist,test
+14,Propel,Product Data Scientist,https://jobs.ashbyhq.com/propel/21faa4f1-6fff-4f93-8c6b-ced611e4e533,data scientist,test
+15,Peloton,Marketing Data Scientist,https://careers.onepeloton.com/en/all-jobs/?gh_jid=8414015,data scientist,test
+16,RTX,AI Engineer (P2) - AI Accelerator,https://globalhr.wd5.myworkdayjobs.com/REC_RTX_Ext_Gateway/job/US-CT-EAST-HARTFORD-RTRC-L--411-Silver-Ln--RTRC-L/AI-Engineer--P2----AI-Accelerator_01894759,ML/AI engineer,test
+17,Databricks,AI FDE (Forward Deployed Engineer) - New Grad (2027),https://databricks.com/company/careers/open-positions/job?gh_jid=8975456002,ML/AI engineer,test
+18,Ande,"Software Engineer, AI (Early Career)",https://jobs.ashbyhq.com/ande/8ff8145e-8040-4a7a-a90c-cc1fdc36deb1,ML/AI engineer,test
+19,Empire State Realty Trust,Applied AI Engineer I,https://jobs.lever.co/esrtreit/9ec61f1b-1eeb-44c8-8be2-f25167b83267,ML/AI engineer,test
+20,Gartner,Associate Data Analyst,https://gartner.wd5.myworkdayjobs.com/EXT/job/Stamford-CT/Associate-Data-Analyst_116838,data analyst,test
+21,MIT Lincoln Laboratory,Data Analyst,https://careers.ll.mit.edu/job/Lexington-Data-Analyst-MA-02420/1452537000/,data analyst,test
+22,Harvard University,Strategic Analytics Fellow,https://jobs.smartrecruiters.com/HarvardUniversity/3743990017533636-strategic-analytics-fellow,data analyst,test
+23,Onebrief,Business Intelligence Analyst,https://www.builtinnyc.com/job/business-intelligence-analyst/13727766,data analyst,test
+24,Braze,People Data Analyst,https://job-boards.greenhouse.io/braze/jobs/8400152,data analyst,test
+25,Mass General Brigham,"Business Planning Analyst, Sustain Analytics",https://massgeneralbrigham.wd1.myworkdayjobs.com/MGBExternal/job/Somerville-MA/Business-Planning-Analyst--Sustain-Analytics_RQ4084759,business analyst,test
+26,The Hartford,Consultant Performance Analytics – General Liability,https://www.builtinnyc.com/job/consultant-performance-analytics-general-liability/13367893,business analyst,test
+27,Kin,"Revenue Operations Analyst, AI Agents",https://jobs.ashbyhq.com/kin/f3ee1362-49aa-4edb-a99a-a9efb7bcdfbc,business analyst,test
+28,ION,"Product Management Quantitative Analyst, 2027 Leadership Development Program, Uniondale",https://jobs.lever.co/ion/619d22de-14cc-486e-89eb-929f783621a6,product analyst,test
+29,Two Sigma,Quantitative Researcher - Full-Time Campus Hire,https://www.builtinnyc.com/job/quantitative-researcher-full-time-campus-hire/12042054,research analyst,test
+30,AQR Capital Management,Quantitative Researcher,https://careers.aqr.com/jobs?gh_jid=8373646&gh_jid=8373646,research analyst,test

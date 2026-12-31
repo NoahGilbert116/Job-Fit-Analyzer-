@@ -225,3 +225,8 @@ __marimo__/
 # Custom project files
 jobs.db
 /text
+CLAUDE.local.md
+.DS_Store
+*.zip
+*.db-journal
+.env
