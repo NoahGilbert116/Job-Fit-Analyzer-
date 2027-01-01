@@ -6,6 +6,7 @@ posting_id,skill,need
 1,Forecasting,preferred
 1,AI agents,preferred
 1,AI coding tools,required
+1,Dashboards,required
 1,Data visualization,required
 2,SQL,required
 2,Python,required
@@ -19,7 +20,6 @@ posting_id,skill,need
 3,Python,required
 3,R,preferred
 3,Statistics,required
-3,A/B testing,required
 3,LLMs,required
 3,AI agents,required
 3,AI coding tools,required
@@ -50,7 +50,6 @@ posting_id,skill,need
 6,APIs,required
 7,SQL,required
 7,Python,required
-7,Statistics,required
 7,A/B testing,preferred
 7,Dashboards,required
 7,Data visualization,required
@@ -153,8 +152,8 @@ posting_id,skill,need
 20,SQL,required
 20,Python,required
 20,R,required
-20,Dashboards,preferred
-20,Data visualization,preferred
+20,Dashboards,required
+20,Data visualization,required
 20,Tableau,preferred
 20,Power BI,preferred
 21,Python,required
@@ -200,7 +199,6 @@ posting_id,skill,need
 29,Statistics,required
 29,Machine learning,required
 29,Forecasting,required
-29,Data pipelines,required
 30,Statistics,required
 30,AI agents,required
 30,AI coding tools,required

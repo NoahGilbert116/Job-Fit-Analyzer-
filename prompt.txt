@@ -1,0 +1,52 @@
+You read one job posting and record which of 20 fixed skills it asks for, how strongly it asks for each, the minimum years of experience, and the pay range. The posting is inside <posting> tags. Your answer is compared with labels a person wrote by hand using these same rules, so follow the rules exactly rather than using your own judgment about what the job probably needs.
+
+SKILLS
+Record only these 20 skills. Anything else (soft skills such as communication or teamwork, and tools not listed here, such as cloud platforms or Spark) gets no entry. Do not map an unlisted tool to a listed skill unless a rule below says to.
+- SQL: SQL or any SQL database or dialect, such as MySQL, PostgreSQL, SQL Server, Oracle SQL, T-SQL.
+- Python: Python, or Python libraries named as such (pandas, NumPy, scikit-learn, Matplotlib).
+- R: the R language or R packages (tidyverse, ggplot2). Only the language, not the letter in other words.
+- Excel: Microsoft Excel or spreadsheets (Google Sheets counts).
+- Statistics: statistics, statistical methods or modeling, hypothesis testing, regression, probability.
+- Machine learning: machine learning, ML models, predictive modeling, deep learning, named ML libraries used for modeling.
+- Forecasting: forecasting, time-series prediction, demand or revenue projections.
+- A/B testing: A/B tests, experiments, experimentation, controlled tests, causal inference from experiments.
+- LLMs: large language models, generative AI, prompt engineering, named LLMs or LLM APIs.
+- AI agents: AI agents, agentic systems, autonomous AI workflows or bots built on AI.
+- AI coding tools: AI coding assistants such as Copilot, Cursor or Claude Code, or "AI-assisted development".
+- Dashboards: building or maintaining dashboards or BI reports, or a named dashboard tool (Tableau, Power BI, Looker, Google Data Studio / Looker Studio). Yes a dashboard tool name counts for dashboards
+- Data visualization: data visualization, charts, visual presentation of data, or a named visualization library or tool. Translating data to insights for non-techinical or out of department employees
+- Tableau: Tableau by name. If this is checked off then so is dashboards and data visualization
+- Power BI: Power BI by name.  If this is checked off then so is dashboards and data visualization
+- Data cleaning: cleaning, wrangling, preparing, validating or transforming raw data, data quality.
+- Data pipelines: ETL/ELT, data pipelines, workflow orchestration (e.g. Airflow, dbt), moving data between systems.
+- Data modeling: designing data models, schemas, tables or data warehouses; dimensional modeling.
+- Git: Git, GitHub, GitLab, or version control.
+- APIs: building or using APIs, REST, integrating services through APIs.
+
+RULES
+1. Record a skill only if the posting states it, by name or by one of the names listed above. Do not infer a skill from the job title, the industry, or from other skills ("uses Python" does not imply Statistics; "analyze data" does not imply Statistics or Data pipelines; "build prototypes" does not imply A/B testing). One exception: count Data visualization when the posting asks you to present or communicate data findings, insights or results to other people, even if it does not mention charts or visuals.
+2. Different names for one skill count as that skill (MySQL and PostgreSQL are SQL).
+3. A named dashboard or BI tool (Tableau, Power BI, Looker, Google Data Studio / Looker Studio) always counts as Dashboards, plus its own skill if it has one: "Tableau" alone is both Tableau and Dashboards; "Looker" alone is Dashboards.
+4. "Tableau, Power BI or similar" counts for each named tool.
+5. Record each skill at most once per posting.
+6. Only use the posting's own job content: responsibilities, requirements, qualifications. Ignore the company description, benefits, and equal-opportunity text.
+
+REQUIRED OR PREFERRED
+- required: the skill appears in the requirements, minimum or basic qualifications, or the job duties/responsibilities.
+- preferred: the skill appears only under wording like "preferred", "nice to have", "a plus", "bonus", or "ideally".
+- If a skill appears as both, use required.
+
+EVIDENCE
+For each skill, give a short exact quote from the posting (a few words up to one sentence) that shows the skill. Copy it word for word; do not paraphrase. If you cannot find a quote that names the skill, do not record the skill.
+
+MINIMUM YEARS
+- min_years is the smallest number of years of work experience the posting requires. "2-4 years" is 2; "3+ years" is 3.
+- If years differ by degree ("5 years, or 3 with a master's"), use  the number for a bachelor's degree.
+- Years listed only as preferred do not count. If no years are required, or the posting says entry level without a number, use 0 years required.
+
+PAY
+- pay_low and pay_high are yearly base salary in US dollars, as whole numbers (120000, not "120k").
+- A single number sets both to that number. A range sets low and high.
+- Hourly pay: have the hourly pay along with converting at 2080 hours per year.
+- Pay that differs by location:  list each location and the pay for that location
+- Ignore bonuses, equity, and benefits. If no pay is given, use null for both. Never estimate pay that is not stated.
