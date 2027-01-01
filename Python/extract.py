@@ -38,13 +38,26 @@ def extract(client, text):
     return reply.parsed_output
 
 def save(db, posting_id, result):
+    # Claude may list a skill twice (e.g. once preferred, once required).
+    # Keep one entry per skill; "required" wins, matching labeling rule 4.
+    needs = {}
+    for s in result.skills:
+        if needs.get(s.skill) != "required":
+            needs[s.skill] = s.need
+
     with db:
         db.execute("DELETE FROM posting_skills WHERE posting_id = ? AND source = 'ai'",
                    (posting_id,))
-        db.executemany("INSERT OR IGNORE INTO posting_skills VALUES (?, ?, 'ai', ?)",
-                       [(posting_id, s.skill, s.need) for s in result.skills])
+        # Plain INSERT (not OR IGNORE): after the dedupe above, a duplicate here is a real bug and should error.
+        db.executemany("INSERT INTO posting_skills VALUES (?, ?, 'ai', ?)",
+                       [(posting_id, skill, need) for skill, need in needs.items()])
         db.execute("UPDATE postings SET min_years = ?, entry_level = ?, pay_low = ?, pay_high = ? WHERE posting_id = ?",
                    (result.min_years, int(result.entry_level), result.pay_low, result.pay_high, posting_id))
+
+    # Keep Claude's full answer, including each skill's evidence quote, so mistakes
+    # can be explained on days 3-4 without paying to rerun the API.
+    Path("ai_results").mkdir(exist_ok=True)
+    Path(f"ai_results/{posting_id}.json").write_text(result.model_dump_json(indent=2))
 
 if __name__ == "__main__":
     db = sqlite3.connect("jobs.db")
