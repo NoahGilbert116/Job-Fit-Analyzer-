@@ -49,13 +49,18 @@ If time runs short, cut SQL queries 4-5, then the pay chart, then per-skill accu
 Five SQL questions: most requested skills by job type; skills in the highest-paid postings; my 10 best-fitting postings; the skill that would raise my average fit most at level 2; skills most often requested together.
 
 ## Commands
-- `python load_skills.py` loads or updates my ratings from `skills.csv`
-- `python load_postings.py` loads the 30 postings from `postings.csv`
-- `python extract.py` runs the AI on `tune` postings
-- `python evaluate.py` prints precision, recall and F1
-- Needs `pip install anthropic pydantic`
+Run from the project folder. On this Mac the command is `python3`, not `python`.
+- `python3 Python/load_skills.py` loads or updates my ratings from `skills.csv`
+- `python3 Python/load_postings.py` loads the 30 postings from `postings.csv`
+- `python3 Python/labeler.py` opens the local labeling form; saves to `labels.csv`
+- `python3 Python/load_labels.py` loads `labels.csv` into `posting_skills` as source `me` (safe to rerun)
+- `sqlite3 jobs.db < SQL/check_labels.sql` shows label counts for all 30 postings
+- `python3 Python/extract.py` runs the AI on `tune` postings
+- `python3 Python/evaluate.py` prints precision, recall and F1
+- Needs `pip3 install anthropic pydantic`
 
 ## Known to-dos in the starter code
 - `extract.py` saves skills only. It still needs to save `min_years`, `pay_low` and `pay_high` to `postings`.
 - `extract.py` is untested against the live API; it was tested with a stand-in.
-- `keyword_search.py`, `load_labels.py`, the CSV export and the 5 queries don't exist yet.
+- `keyword_search.py`, the CSV export and the 5 queries don't exist yet.
+- Scripts live in `Python/` and SQL files in `SQL/`, but scripts use paths relative to the project folder, so run them from there. `load_skills.py` still reads `schema.sql` from the project folder if tables are missing; it's now `SQL/schema.sql`.
