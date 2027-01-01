@@ -8,9 +8,10 @@ with open("labels.csv", newline = "", encoding = "utf-8-sig") as f:
     rows = list(csv.DictReader(f))
 
 with db:
-    db.execute("""DELETE FROM posting_skills WHERE source = 'me'""")
+    db.execute("DELETE FROM posting_skills WHERE source = 'me'")
     db.executemany("""INSERT INTO posting_skills (posting_id, skill, source, need)
-           VALUES (me)""",
+           VALUES (:posting_id, :skill, 'me', :need)""",
            rows,
            )
-print(db.execute("SELECT COUNT(*) from posting_skills").fetchone())
+print(db.execute("SELECT COUNT(*), COUNT(DISTINCT posting_id) from posting_skills WHERE source = 'me'").fetchone())
+db.close()
