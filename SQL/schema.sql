@@ -7,7 +7,8 @@ CREATE TABLE postings (
   min_years INTEGER,
   pay_low INTEGER,
   pay_high INTEGER,
-  split TEXT CHECK (split IN ('tune', 'test', 'new'))
+  split TEXT CHECK (split IN ('tune', 'test', 'new')),
+  entry_level INTEGER CHECK (entry_level IN (0, 1))
 );
 CREATE TABLE skills (
   skill TEXT PRIMARY KEY,

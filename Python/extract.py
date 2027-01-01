@@ -1,8 +1,10 @@
 import sqlite3
+import sys
 from pathlib import Path
 from typing import Literal
 from anthropic import Anthropic
 from pydantic import BaseModel
+
 
 SKILLS = ("SQL", "Python", "R", "Excel", "Statistics", "Machine learning",
           "Forecasting", "A/B testing", "LLMs", "AI agents", "AI coding tools",
@@ -16,6 +18,7 @@ class SkillNeed(BaseModel):
 
 class Posting(BaseModel):
     min_years: int | None
+    entry_level: bool
     pay_low: int | None
     pay_high: int | None
     skills: list[SkillNeed]
@@ -25,11 +28,13 @@ RULES = Path("prompt.txt").read_text()
 def extract(client, text):
     reply = client.messages.parse(
         model="claude-haiku-5-5",
-        max_tokens=4000,
+        max_tokens=10000,
         system=RULES,
         messages=[{"role": "user", "content": f"<posting>{text}</posting>"}],
         output_format=Posting,
     )
+    if reply.stop_reason != "end_turn":
+        raise RuntimeError(f"Reply didn't finish properly: {reply.stop_reason}")
     return reply.parsed_output
 
 def save(db, posting_id, result):
@@ -38,9 +43,21 @@ def save(db, posting_id, result):
                    (posting_id,))
         db.executemany("INSERT OR IGNORE INTO posting_skills VALUES (?, ?, 'ai', ?)",
                        [(posting_id, s.skill, s.need) for s in result.skills])
+        db.execute("UPDATE postings SET min_years = ?, entry_level = ?, pay_low = ?, pay_high = ? WHERE posting_id = ?",
+                   (result.min_years, int(result.entry_level), result.pay_low, result.pay_high, posting_id))
 
 if __name__ == "__main__":
     db = sqlite3.connect("jobs.db")
-    client = Anthropic()  # reads ANTHROPIC_API_KEY from your environment
-    for (pid,) in db.execute("SELECT posting_id FROM postings WHERE split = 'tune'").fetchall():
+    if len(sys.argv) > 1:
+        ids = [int(sys.argv[1])]
+    else:
+        ids = [pid for (pid,) in db.execute("SELECT posting_id FROM postings WHERE split = 'tune'").fetchall()]
+    
+    for pid in ids:
+        row = db.execute("SELECT split FROM postings WHERE posting_id = ?", (pid,)).fetchone()
+        if row is None or row[0] != "tune":
+            sys.exit(f"Posting {pid} is not a tune posting. Stopping.")
+    client = Anthropic()  # uses your ant login or ANTHROPIC_API_KEY.
+    for pid in ids:
         save(db, pid, extract(client, Path(f"text/{pid}.txt").read_text()))
+        print("saved", pid)

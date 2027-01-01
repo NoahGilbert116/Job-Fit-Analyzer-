@@ -42,7 +42,14 @@ For each skill, give a short exact quote from the posting (a few words up to one
 MINIMUM YEARS
 - min_years is the smallest number of years of work experience the posting requires. "2-4 years" is 2; "3+ years" is 3.
 - If years differ by degree ("5 years, or 3 with a master's"), use  the number for a bachelor's degree.
-- Years listed only as preferred do not count. If no years are required, or the posting says entry level without a number, use 0 years required.
+- Use 0 only when the posting itself says so: a range starting at 0 ("0-2 years") or "no experience required".
+- Use null when the posting states no required years, including when it only says "entry level" or "new grad" without a number. Never guess.
+- Years listed only as preferred do not count.
+
+ENTRY LEVEL
+- entry_level is true when the posting explicitly describes the role as entry level or for people early in their careers: "entry level", "new grad", "recent graduate", "early career", "junior", "no experience required", or a years range starting at 0. The job title counts (e.g. "Junior Data Analyst").
+- Otherwise it is false, including when the posting says nothing about experience or level. Do not infer it from the pay, the responsibilities, or a low number of years; a title like "Associate" alone does not count.
+- entry_level is separate from min_years: a posting can say "entry level" and also require 1 year.
 
 PAY
 - pay_low and pay_high are yearly base salary in US dollars, as whole numbers (120000, not "120k").
