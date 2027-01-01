@@ -1,0 +1,206 @@
+posting_id,skill,need
+1,SQL,required
+1,Python,required
+1,Statistics,required
+1,Machine learning,required
+1,Forecasting,preferred
+1,AI agents,preferred
+1,AI coding tools,required
+1,Data visualization,required
+2,SQL,required
+2,Python,required
+2,Statistics,required
+2,Machine learning,required
+2,A/B testing,required
+2,Dashboards,preferred
+2,Data visualization,required
+2,Data modeling,required
+3,SQL,required
+3,Python,required
+3,R,preferred
+3,Statistics,required
+3,A/B testing,required
+3,LLMs,required
+3,AI agents,required
+3,AI coding tools,required
+3,Data visualization,required
+3,Data modeling,required
+4,SQL,required
+4,Python,required
+4,LLMs,required
+4,AI agents,required
+4,AI coding tools,required
+4,Dashboards,required
+4,Data visualization,required
+4,APIs,required
+5,SQL,required
+5,Python,required
+5,Statistics,required
+5,Dashboards,required
+5,Data visualization,required
+5,Tableau,required
+5,Power BI,required
+5,Data modeling,required
+6,SQL,required
+6,Python,required
+6,Excel,required
+6,Statistics,required
+6,Dashboards,required
+6,Data visualization,required
+6,APIs,required
+7,SQL,required
+7,Python,required
+7,Statistics,required
+7,A/B testing,preferred
+7,Dashboards,required
+7,Data visualization,required
+7,Tableau,required
+7,Power BI,required
+7,Data pipelines,preferred
+7,Data modeling,required
+7,APIs,preferred
+8,SQL,required
+8,Python,required
+8,Excel,required
+8,Statistics,required
+8,Dashboards,required
+8,Data visualization,required
+8,Power BI,required
+9,SQL,preferred
+9,Python,preferred
+9,Excel,required
+9,Statistics,required
+9,Power BI,preferred
+10,SQL,preferred
+10,Python,preferred
+10,R,preferred
+10,Excel,required
+10,Statistics,required
+11,SQL,required
+11,Python,required
+11,Statistics,required
+11,Machine learning,required
+11,Forecasting,required
+11,A/B testing,required
+11,Data visualization,required
+12,SQL,required
+12,Python,required
+12,R,required
+12,Statistics,required
+12,Machine learning,required
+12,Forecasting,required
+12,Dashboards,required
+12,Data visualization,required
+12,Data cleaning,required
+12,Data pipelines,required
+12,Data modeling,required
+12,Git,required
+13,SQL,required
+13,Python,required
+13,AI agents,preferred
+13,AI coding tools,preferred
+13,Dashboards,required
+13,Data visualization,required
+13,Data cleaning,preferred
+13,Data pipelines,preferred
+13,Data modeling,required
+14,SQL,required
+14,Python,required
+14,A/B testing,required
+14,AI agents,required
+14,AI coding tools,required
+14,Dashboards,required
+14,Data visualization,required
+14,Data pipelines,preferred
+15,SQL,preferred
+15,Python,required
+15,R,required
+15,AI agents,preferred
+15,AI coding tools,preferred
+15,Dashboards,preferred
+15,Data visualization,required
+15,Tableau,preferred
+15,Power BI,preferred
+15,Data pipelines,preferred
+16,SQL,required
+16,Python,required
+16,Machine learning,required
+16,LLMs,preferred
+16,AI agents,required
+16,AI coding tools,required
+16,Dashboards,required
+16,Data visualization,required
+16,Data pipelines,required
+16,Git,required
+16,APIs,required
+17,Python,required
+17,Statistics,required
+17,Machine learning,required
+17,AI agents,required
+17,AI coding tools,required
+18,SQL,required
+18,Python,required
+18,LLMs,required
+18,AI agents,required
+18,AI coding tools,required
+18,APIs,required
+19,SQL,required
+19,R,required
+19,AI agents,required
+19,AI coding tools,required
+19,Git,required
+19,APIs,required
+20,SQL,required
+20,Python,required
+20,R,required
+20,Dashboards,preferred
+20,Data visualization,preferred
+20,Tableau,preferred
+20,Power BI,preferred
+21,Python,required
+21,Statistics,required
+21,Machine learning,preferred
+21,Forecasting,required
+21,Dashboards,preferred
+21,Data visualization,preferred
+21,Git,preferred
+22,R,required
+22,Statistics,required
+22,Dashboards,required
+22,Data visualization,required
+23,SQL,required
+23,LLMs,preferred
+23,AI agents,required
+23,AI coding tools,required
+23,Dashboards,preferred
+23,Data visualization,preferred
+23,Tableau,preferred
+23,Power BI,preferred
+24,SQL,required
+24,Python,required
+24,Statistics,required
+24,Dashboards,required
+24,Data visualization,required
+24,Data cleaning,required
+24,Data pipelines,required
+24,Data modeling,required
+25,Excel,required
+25,Data visualization,required
+25,Tableau,required
+25,Power BI,required
+26,Excel,required
+26,Dashboards,required
+26,Data visualization,required
+26,Tableau,required
+26,Power BI,required
+27,SQL,required
+27,Dashboards,required
+27,Data visualization,required
+29,Python,required
+29,Statistics,required
+29,Machine learning,required
+29,Forecasting,required
+29,Data pipelines,required
+30,Statistics,required
+30,AI agents,required
+30,AI coding tools,required

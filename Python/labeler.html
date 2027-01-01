@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Labeling form</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+  :root {
+    --bg: #f6f5f2; --panel: #ffffff; --ink: #1d1d1b; --muted: #6b6a66; --line: #e2e0da;
+    --req: #1f5fbf; --req-bg: #e6eefb; --pref: #8a5a00; --pref-bg: #fbf1dc; --focus: #f0eee8;
+    --ok: #2e7d4f;
+  }
+  * { box-sizing: border-box; }
+  html, body { height: 100%; margin: 0; }
+  body { font: 15px/1.5 -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; color: var(--ink); background: var(--bg);
+         display: grid; grid-template-rows: auto 1fr auto; }
+  header { display: flex; align-items: center; gap: 12px; padding: 10px 18px; border-bottom: 1px solid var(--line); background: var(--panel); }
+  header h1 { font-size: 15px; margin: 0 12px 0 0; font-weight: 600; }
+  select, button { font: inherit; }
+  select { padding: 4px 6px; border: 1px solid var(--line); border-radius: 6px; background: #fff; max-width: 360px; }
+  .navbtn { padding: 4px 12px; border: 1px solid var(--line); border-radius: 6px; background: #fff; cursor: pointer; }
+  .navbtn:hover { background: var(--focus); }
+  .progress { margin-left: auto; display: flex; align-items: center; gap: 10px; color: var(--muted); font-size: 12px; }
+  .bar { width: 140px; height: 6px; background: var(--line); border-radius: 3px; overflow: hidden; }
+  .bar > div { height: 100%; background: var(--ok); transform: scaleX(0); transform-origin: left; transition: transform .2s; }
+  #status { min-width: 70px; text-align: right; font-size: 12px; color: var(--muted); }
+  #status.err { color: #b3261e; }
+
+  main { display: grid; grid-template-columns: minmax(0, 1fr) 380px; min-height: 0; }
+  .posting { overflow: auto; padding: 22px 32px 40px; }
+  .posting .meta { color: var(--muted); font-size: 12px; margin-bottom: 4px; }
+  .posting h2 { font-size: 20px; margin: 0 0 4px; }
+  .posting a { color: var(--req); font-size: 12px; }
+  #text { white-space: pre-wrap; font-size: 15px; line-height: 1.6; max-width: 78ch; margin-top: 18px; }
+
+  aside { border-left: 1px solid var(--line); background: var(--panel); overflow: auto; padding: 14px 16px 24px; }
+  .count { font-size: 12px; color: var(--muted); margin: 0 0 8px; }
+  .skill { display: flex; align-items: center; justify-content: space-between; gap: 8px; padding: 4px 8px; border-radius: 6px; cursor: default; }
+  .skill.focused { background: var(--focus); outline: 1px solid var(--line); }
+  .skill .name { font-size: 15px; }
+  .skill.has-req .name { color: var(--req); font-weight: 600; }
+  .skill.has-pref .name { color: var(--pref); font-weight: 600; }
+  .seg { display: inline-flex; border: 1px solid var(--line); border-radius: 6px; overflow: hidden; flex-shrink: 0; }
+  .seg button { border: 0; background: #fff; padding: 3px 9px; font-size: 12px; cursor: pointer; color: var(--muted); }
+  .seg button + button { border-left: 1px solid var(--line); }
+  .seg button.on[data-v=""] { background: var(--focus); color: var(--ink); }
+  .seg button.on[data-v="required"] { background: var(--req-bg); color: var(--req); font-weight: 600; }
+  .seg button.on[data-v="preferred"] { background: var(--pref-bg); color: var(--pref); font-weight: 600; }
+
+  .done { display: flex; align-items: center; gap: 8px; margin: 16px 0 10px; padding: 10px; border: 1px solid var(--line); border-radius: 8px; cursor: pointer; }
+  .done input { width: 16px; height: 16px; }
+  label.small { font-size: 12px; color: var(--muted); display: block; margin-bottom: 4px; }
+  textarea { width: 100%; min-height: 90px; font: inherit; font-size: 15px; padding: 8px; border: 1px solid var(--line); border-radius: 8px; resize: vertical; }
+
+  footer { padding: 6px 18px; font-size: 12px; color: var(--muted); border-top: 1px solid var(--line); background: var(--panel); }
+  kbd { font: 12px ui-monospace, monospace; border: 1px solid var(--line); border-bottom-width: 2px; border-radius: 4px; padding: 0 4px; background: #fff; }
+</style>
+</head>
+<body>
+<header>
+  <h1>Labeling form</h1>
+  <button class="navbtn" id="prev" title="Previous posting (←)">← Prev</button>
+  <select id="picker" aria-label="Posting"></select>
+  <button class="navbtn" id="next" title="Next posting (→)">Next →</button>
+  <div class="progress"><span id="donecount">0 / 30 done</span><div class="bar"><div id="barfill"></div></div></div>
+  <span id="status"></span>
+</header>
+
+<main>
+  <section class="posting">
+    <div class="meta" id="meta"></div>
+    <h2 id="title"></h2>
+    <a id="link" target="_blank" rel="noopener">Open original posting ↗</a>
+    <div id="text"></div>
+  </section>
+  <aside>
+    <p class="count" id="count"></p>
+    <div id="skills"></div>
+    <label class="done"><input type="checkbox" id="done"> Finished labeling this posting</label>
+    <label class="small" for="note">Notes for this posting (copy decisions into labeling_notes.md)</label>
+    <textarea id="note"></textarea>
+  </aside>
+</main>
+
+<footer>
+  <kbd>←</kbd> <kbd>→</kbd> change posting &nbsp;·&nbsp; <kbd>↑</kbd> <kbd>↓</kbd> move between skills &nbsp;·&nbsp;
+  <kbd>R</kbd> required &nbsp; <kbd>P</kbd> preferred &nbsp; <kbd>N</kbd> none &nbsp;·&nbsp; <kbd>D</kbd> mark done &nbsp;·&nbsp;
+  Saves automatically to labels.csv
+</footer>
+
+<script>
+const $ = id => document.getElementById(id);
+let S = null;            // state from the server
+let idx = 0;             // index into S.postings
+let focus = 0;           // focused skill row
+let saveTimer = null;
+
+const cur = () => S.postings[idx];
+const curLabels = () => (S.labels[cur().id] ??= {});
+
+async function init() {
+  S = await (await fetch("/api/state")).json();
+  S.progress.done = new Set(S.progress.done || []);
+  S.progress.notes ||= {};
+  S.postings.forEach((p, i) => {
+    const o = document.createElement("option");
+    o.value = i; $("picker").append(o);
+  });
+  const firstOpen = S.postings.findIndex(p => !S.progress.done.has(p.id));
+  await show(firstOpen === -1 ? 0 : firstOpen);
+}
+
+function refreshPicker() {
+  [...$("picker").options].forEach((o, i) => {
+    const p = S.postings[i];
+    o.textContent = `${S.progress.done.has(p.id) ? "✓" : "  "} ${p.id}. ${p.company} — ${p.title}`;
+  });
+  $("picker").value = idx;
+  const n = S.progress.done.size, total = S.postings.length;
+  $("donecount").textContent = `${n} / ${total} done`;
+  $("barfill").style.transform = `scaleX(${n / total})`;
+}
+
+async function show(i) {
+  await flush();
+  idx = Math.max(0, Math.min(S.postings.length - 1, i));
+  focus = 0;
+  const p = cur();
+  $("meta").textContent = `Posting ${p.id} · ${p.split}`;
+  $("title").textContent = `${p.company} — ${p.title}`;
+  $("link").href = p.url;
+  $("text").textContent = "Loading…";
+  const r = await fetch(`/api/text/${p.id}`);
+  $("text").textContent = await r.text();
+  document.querySelector(".posting").scrollTop = 0;
+  $("done").checked = S.progress.done.has(p.id);
+  $("note").value = S.progress.notes[p.id] || "";
+  renderSkills();
+  refreshPicker();
+}
+
+function renderSkills() {
+  const L = curLabels(), box = $("skills");
+  box.innerHTML = "";
+  S.skills.forEach((s, i) => {
+    const row = document.createElement("div");
+    row.className = "skill" + (i === focus ? " focused" : "") +
+      (L[s] === "required" ? " has-req" : L[s] === "preferred" ? " has-pref" : "");
+    const name = document.createElement("span");
+    name.className = "name"; name.textContent = s;
+    const seg = document.createElement("div"); seg.className = "seg";
+    [["", "—"], ["required", "Required"], ["preferred", "Preferred"]].forEach(([v, t]) => {
+      const b = document.createElement("button");
+      b.dataset.v = v; b.textContent = t;
+      if ((L[s] || "") === v) b.classList.add("on");
+      b.onclick = () => { focus = i; setNeed(s, v); };
+      seg.append(b);
+    });
+    row.onclick = e => { if (e.target === row || e.target === name) { focus = i; renderSkills(); } };
+    row.append(name, seg); box.append(row);
+  });
+  const n = Object.keys(L).length;
+  $("count").textContent = `${n} skill${n === 1 ? "" : "s"} marked`;
+}
+
+function setNeed(skill, v) {
+  const L = curLabels();
+  if (v) L[skill] = v; else delete L[skill];
+  renderSkills(); queueSave();
+}
+
+function queueSave() {
+  $("status").className = ""; $("status").textContent = "Saving…";
+  clearTimeout(saveTimer);
+  saveTimer = setTimeout(save, 400);
+}
+
+async function flush() { if (saveTimer) { clearTimeout(saveTimer); await save(); } }
+
+async function save() {
+  saveTimer = null;
+  const p = cur();
+  try {
+    const r = await fetch("/api/save", {
+      method: "POST", headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({ id: p.id, labels: curLabels(), done: $("done").checked, note: $("note").value })
+    });
+    if (!r.ok) throw new Error((await r.json()).error || r.status);
+    $("status").textContent = "Saved ✓";
+  } catch (e) {
+    $("status").className = "err"; $("status").textContent = "Not saved: " + e.message;
+  }
+}
+
+$("done").onchange = () => {
+  const id = cur().id;
+  $("done").checked ? S.progress.done.add(id) : S.progress.done.delete(id);
+  refreshPicker(); queueSave();
+};
+$("note").oninput = () => { S.progress.notes[cur().id] = $("note").value; queueSave(); };
+$("prev").onclick = () => show(idx - 1);
+$("next").onclick = () => show(idx + 1);
+$("picker").onchange = e => show(+e.target.value);
+
+document.addEventListener("keydown", e => {
+  if (e.target.matches("textarea, select, input[type=text]") || e.metaKey || e.ctrlKey || e.altKey) return;
+  const k = e.key.toLowerCase();
+  const act = {
+    arrowleft: () => show(idx - 1),
+    arrowright: () => show(idx + 1),
+    arrowup: () => { focus = (focus + S.skills.length - 1) % S.skills.length; renderSkills(); },
+    arrowdown: () => { focus = (focus + 1) % S.skills.length; renderSkills(); },
+    r: () => setNeed(S.skills[focus], "required"),
+    p: () => setNeed(S.skills[focus], "preferred"),
+    n: () => setNeed(S.skills[focus], ""),
+    d: () => { $("done").checked = !$("done").checked; $("done").onchange(); },
+  }[k];
+  if (act) { e.preventDefault(); act(); }
+});
+
+window.addEventListener("beforeunload", e => { if (saveTimer) { save(); e.preventDefault(); } });
+init();
+</script>
+</body>
+</html>

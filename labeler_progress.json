@@ -1,0 +1,42 @@
+{
+  "done": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30
+  ],
+  "notes": {
+    "3": "Posting 3 \"with the ability to develop prototypes\" -> A/B testing, required. Why: developing prototypes means you must test them",
+    "1": "Posting 1 \"Ability to communicate findings and actionable recommendations to technical and non-technical stakeholders.\" -> Data Visualization, required. Why: is explaining data visualization without saying it",
+    "4": "Posting 4 \"Experience building dashboards, reporting, or people analytics, as well as bots, agents, apps, workflows, internal knowledge bases, or ticketing and service-desk automations.\" -> data visualization along with dashboards",
+    "6": "Posting 6 \"You bring a strong technical toolkit, including SQL, Excel, Google Data Studio/Data Visualization, and enjoy working with SQL on a day-to-day basis\" ->  dashboards along with data visualization",
+    "7": "Posting 7 \"Hands-on experience with Python for data analysis.\" -> Statistics, required. Why:  Implied",
+    "28": "nothing fits our skills"
+  }
+}
