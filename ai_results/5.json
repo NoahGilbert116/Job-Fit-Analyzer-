@@ -1,0 +1,58 @@
+{
+  "min_years": 2,
+  "entry_level": false,
+  "pay_low": 68600,
+  "pay_high": 108000,
+  "skills": [
+    {
+      "skill": "SQL",
+      "need": "preferred",
+      "evidence": "familiarity with programming languages (SQL, Python)"
+    },
+    {
+      "skill": "Python",
+      "need": "preferred",
+      "evidence": "familiarity with programming languages (SQL, Python)"
+    },
+    {
+      "skill": "Excel",
+      "need": "required",
+      "evidence": "Advanced Excel"
+    },
+    {
+      "skill": "Statistics",
+      "need": "required",
+      "evidence": "Ability to utilize analytical, statistical, and programming skills"
+    },
+    {
+      "skill": "A/B testing",
+      "need": "required",
+      "evidence": "measuring incremental impact against a control group"
+    },
+    {
+      "skill": "Dashboards",
+      "need": "required",
+      "evidence": "Looker, Power BI or equivalent experience required"
+    },
+    {
+      "skill": "Data visualization",
+      "need": "required",
+      "evidence": "Translate data into clear insights"
+    },
+    {
+      "skill": "Tableau",
+      "need": "required",
+      "evidence": "Demonstrated capabilities of working with data through experience and skills/tool knowledge (Power BI, Tableau, Looker)"
+    },
+    {
+      "skill": "Power BI",
+      "need": "required",
+      "evidence": "Looker, Power BI or equivalent experience required"
+    },
+    {
+      "skill": "Data modeling",
+      "need": "required",
+      "evidence": "Advanced data modeling and data manipulation skills"
+    }
+  ]
+}

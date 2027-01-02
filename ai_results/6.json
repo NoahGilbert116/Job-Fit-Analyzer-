@@ -1,0 +1,43 @@
+{
+  "min_years": 1,
+  "entry_level": false,
+  "pay_low": 70000,
+  "pay_high": 85000,
+  "skills": [
+    {
+      "skill": "SQL",
+      "need": "required",
+      "evidence": "enjoy working with SQL on a day-to-day basis"
+    },
+    {
+      "skill": "Python",
+      "need": "preferred",
+      "evidence": "or Python is a significant plus"
+    },
+    {
+      "skill": "Excel",
+      "need": "required",
+      "evidence": "You bring a strong technical toolkit, including SQL, Excel"
+    },
+    {
+      "skill": "Dashboards",
+      "need": "required",
+      "evidence": "design and maintain customized dashboards"
+    },
+    {
+      "skill": "Data visualization",
+      "need": "required",
+      "evidence": "Google Data Studio/Data Visualization"
+    },
+    {
+      "skill": "Data pipelines",
+      "need": "preferred",
+      "evidence": "ETL tools (Rivery, Supermetrics)"
+    },
+    {
+      "skill": "APIs",
+      "need": "preferred",
+      "evidence": "Experience with Marketing APIs"
+    }
+  ]
+}

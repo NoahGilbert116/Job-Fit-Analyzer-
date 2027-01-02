@@ -1,0 +1,33 @@
+{
+  "min_years": 0,
+  "entry_level": true,
+  "pay_low": 85000,
+  "pay_high": 85000,
+  "skills": [
+    {
+      "skill": "Excel",
+      "need": "required",
+      "evidence": "Proficiency in Excel and PowerPoint"
+    },
+    {
+      "skill": "Data visualization",
+      "need": "required",
+      "evidence": "audit survey flow and visualizations"
+    },
+    {
+      "skill": "SQL",
+      "need": "preferred",
+      "evidence": "Familiarity with coding (SQL, Python, R, VBA etc.) is a plus"
+    },
+    {
+      "skill": "Python",
+      "need": "preferred",
+      "evidence": "Familiarity with coding (SQL, Python, R, VBA etc.) is a plus"
+    },
+    {
+      "skill": "R",
+      "need": "preferred",
+      "evidence": "Familiarity with coding (SQL, Python, R, VBA etc.) is a plus"
+    }
+  ]
+}

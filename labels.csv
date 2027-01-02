@@ -19,7 +19,6 @@ posting_id,skill,need
 3,SQL,required
 3,Python,required
 3,R,preferred
-3,Statistics,required
 3,LLMs,required
 3,AI agents,required
 3,AI coding tools,required
@@ -44,7 +43,6 @@ posting_id,skill,need
 6,SQL,required
 6,Python,required
 6,Excel,required
-6,Statistics,required
 6,Dashboards,required
 6,Data visualization,required
 6,APIs,required
@@ -61,20 +59,18 @@ posting_id,skill,need
 8,SQL,required
 8,Python,required
 8,Excel,required
-8,Statistics,required
 8,Dashboards,required
 8,Data visualization,required
 8,Power BI,required
 9,SQL,preferred
 9,Python,preferred
 9,Excel,required
-9,Statistics,required
+9,Forecasting,required
 9,Power BI,preferred
 10,SQL,preferred
 10,Python,preferred
 10,R,preferred
 10,Excel,required
-10,Statistics,required
 11,SQL,required
 11,Python,required
 11,Statistics,required

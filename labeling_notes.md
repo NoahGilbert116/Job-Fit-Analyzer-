@@ -17,5 +17,11 @@ Posting 29 "Conduct independent research, create investment ideas, collaborate w
 - A named dashboard/BI tool (Tableau, Power BI, Looker, Google Data Studio / Looker Studio) always counts as Dashboards too.
 - Dropped as too loose: prototypes -> A/B testing, Python/data analysis -> Statistics, analyzing data -> Data pipelines.
 
+## Label fixes after the first AI run (day 3, Jan 1)
+Found while reviewing tune disagreements. Each fix applies a rule I had already written, not the AI's answer.
+- Removed Statistics from postings 3, 6, 8, 9, 10. Why: it came only from "analytical mind" / "analytically driven" wording, which Rule 1 (no inferring) already excludes. Went through all 30 postings for the same wording; no test postings (11-30) needed this change.
+- Added Forecasting (required) to posting 9. Why: the posting says "develop accurate forecasting models"; I missed it the first time. 
+- Score before these fixes (tune, AI): precision 0.84, recall 0.78, F1 0.81.
+
 ## Open questions
 

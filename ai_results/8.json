@@ -1,0 +1,43 @@
+{
+  "min_years": null,
+  "entry_level": true,
+  "pay_low": null,
+  "pay_high": null,
+  "skills": [
+    {
+      "skill": "Excel",
+      "need": "required",
+      "evidence": "Proficient in Excel"
+    },
+    {
+      "skill": "SQL",
+      "need": "required",
+      "evidence": "programming languages such as SQL and Python"
+    },
+    {
+      "skill": "Python",
+      "need": "required",
+      "evidence": "programming languages such as SQL and Python"
+    },
+    {
+      "skill": "Forecasting",
+      "need": "required",
+      "evidence": "Assisting the development and forecasting of regional budgets/KPIs"
+    },
+    {
+      "skill": "Data visualization",
+      "need": "required",
+      "evidence": "Assisting in the preparation of key internal and external presentations"
+    },
+    {
+      "skill": "Dashboards",
+      "need": "preferred",
+      "evidence": "preferable experience with reporting tools such as IBM Cognos, Qlik, Microsoft Power BI"
+    },
+    {
+      "skill": "Power BI",
+      "need": "preferred",
+      "evidence": "Microsoft Power BI"
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "min_years": 2,
+  "entry_level": false,
+  "pay_low": 120000,
+  "pay_high": 140000,
+  "skills": [
+    {
+      "skill": "Statistics",
+      "need": "required",
+      "evidence": "solid foundation in applied statistics and modeling"
+    },
+    {
+      "skill": "Machine learning",
+      "need": "required",
+      "evidence": "Experience building and validating predictive or statistical models"
+    },
+    {
+      "skill": "A/B testing",
+      "need": "required",
+      "evidence": "Experience with experiment design and A/B testing"
+    },
+    {
+      "skill": "Data visualization",
+      "need": "required",
+      "evidence": "effectively communicate the results"
+    }
+  ]
+}

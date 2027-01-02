@@ -1,6 +1,7 @@
 import sqlite3
+import sys
 
-def score(db, source, split="test"):
+def score(db, source, split):
     def pairs(src):
         return set(db.execute(
             """SELECT posting_id, skill FROM posting_skills
@@ -16,5 +17,10 @@ def score(db, source, split="test"):
 
 if __name__ == "__main__":
     db = sqlite3.connect("jobs.db")
+    if len(sys.argv) > 1:
+        split = sys.argv[1]
+    else:
+        split = "test"
+
     for source in ("keyword", "ai"):
-        print(source, [round(x, 2) for x in score(db, source)])
+        print(source, [round(x, 2) for x in score(db, source, split)])

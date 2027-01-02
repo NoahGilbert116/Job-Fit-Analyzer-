@@ -1,0 +1,48 @@
+{
+  "min_years": null,
+  "entry_level": false,
+  "pay_low": 170000,
+  "pay_high": 196000,
+  "skills": [
+    {
+      "skill": "Python",
+      "need": "required",
+      "evidence": "Proficiency in Python and experience with libraries such as scikit-learn and statsmodels"
+    },
+    {
+      "skill": "SQL",
+      "need": "required",
+      "evidence": "Experience using SQL to analyze large datasets and generate insights."
+    },
+    {
+      "skill": "Statistics",
+      "need": "required",
+      "evidence": "Understanding of statistical principles and the ability to apply them to data and experimental results."
+    },
+    {
+      "skill": "Machine learning",
+      "need": "required",
+      "evidence": "Apply simulation, optimization, predictive modeling, and A/B testing"
+    },
+    {
+      "skill": "A/B testing",
+      "need": "required",
+      "evidence": "Apply simulation, optimization, predictive modeling, and A/B testing"
+    },
+    {
+      "skill": "Dashboards",
+      "need": "required",
+      "evidence": "Build reusable tools, analyses, and dashboards"
+    },
+    {
+      "skill": "Data visualization",
+      "need": "required",
+      "evidence": "Familiarity with data visualization tools such as Matplotlib, Seaborn, or Looker."
+    },
+    {
+      "skill": "AI coding tools",
+      "need": "required",
+      "evidence": "Use AI-assisted development tools to accelerate coding"
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "min_years": 1,
+  "entry_level": true,
+  "pay_low": 90000,
+  "pay_high": 110000,
+  "skills": [
+    {
+      "skill": "SQL",
+      "need": "required",
+      "evidence": "Strong proficiency in SQL"
+    },
+    {
+      "skill": "Python",
+      "need": "required",
+      "evidence": "Hands-on experience with Python for data analysis."
+    },
+    {
+      "skill": "A/B testing",
+      "need": "required",
+      "evidence": "define and measure success for campaigns, experiments, and product initiatives"
+    },
+    {
+      "skill": "Dashboards",
+      "need": "required",
+      "evidence": "Build Looker dashboards"
+    },
+    {
+      "skill": "Data visualization",
+      "need": "required",
+      "evidence": "Experience with data visualization and BI tools"
+    },
+    {
+      "skill": "Power BI",
+      "need": "required",
+      "evidence": "Looker, Power BI, or similar"
+    },
+    {
+      "skill": "Data cleaning",
+      "need": "required",
+      "evidence": "ensure data is accessible, accurate, and high quality"
+    },
+    {
+      "skill": "Data pipelines",
+      "need": "required",
+      "evidence": "uphold governance across analytics pipelines"
+    },
+    {
+      "skill": "Data modeling",
+      "need": "required",
+      "evidence": "Use SQL and dbt for data modeling"
+    },
+    {
+      "skill": "APIs",
+      "need": "preferred",
+      "evidence": "data pipelines (including via APIs)"
+    }
+  ]
+}

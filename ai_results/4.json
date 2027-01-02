@@ -1,0 +1,38 @@
+{
+  "min_years": 1,
+  "entry_level": false,
+  "pay_low": 110000,
+  "pay_high": 150000,
+  "skills": [
+    {
+      "skill": "APIs",
+      "need": "required",
+      "evidence": "connecting and configuring them through APIs, webhooks, and workflows"
+    },
+    {
+      "skill": "Python",
+      "need": "required",
+      "evidence": "Working proficiency in Python and SQL"
+    },
+    {
+      "skill": "SQL",
+      "need": "required",
+      "evidence": "Working proficiency in Python and SQL"
+    },
+    {
+      "skill": "LLMs",
+      "need": "required",
+      "evidence": "Hands-on experience building with LLMs and AI tooling"
+    },
+    {
+      "skill": "AI agents",
+      "need": "required",
+      "evidence": "Build AI agents and workflows that can answer questions"
+    },
+    {
+      "skill": "Dashboards",
+      "need": "required",
+      "evidence": "Build people analytics and dashboards"
+    }
+  ]
+}

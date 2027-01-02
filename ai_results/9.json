@@ -1,0 +1,48 @@
+{
+  "min_years": null,
+  "entry_level": false,
+  "pay_low": 65000,
+  "pay_high": 75000,
+  "skills": [
+    {
+      "skill": "Excel",
+      "need": "required",
+      "evidence": "Must be proficient in Excel"
+    },
+    {
+      "skill": "Data cleaning",
+      "need": "required",
+      "evidence": "assessing the quality of data provided"
+    },
+    {
+      "skill": "Python",
+      "need": "preferred",
+      "evidence": "Knowledge of Python, API, PowerBI, SQL, and AI is advantageous"
+    },
+    {
+      "skill": "SQL",
+      "need": "preferred",
+      "evidence": "Knowledge of Python, API, PowerBI, SQL, and AI is advantageous"
+    },
+    {
+      "skill": "APIs",
+      "need": "preferred",
+      "evidence": "Knowledge of Python, API, PowerBI, SQL, and AI is advantageous"
+    },
+    {
+      "skill": "Power BI",
+      "need": "preferred",
+      "evidence": "Knowledge of Python, API, PowerBI, SQL, and AI is advantageous"
+    },
+    {
+      "skill": "Dashboards",
+      "need": "preferred",
+      "evidence": "Knowledge of Python, API, PowerBI, SQL, and AI is advantageous"
+    },
+    {
+      "skill": "Data visualization",
+      "need": "preferred",
+      "evidence": "Knowledge of Python, API, PowerBI, SQL, and AI is advantageous"
+    }
+  ]
+}

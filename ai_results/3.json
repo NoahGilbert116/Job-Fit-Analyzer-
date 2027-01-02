@@ -1,0 +1,33 @@
+{
+  "min_years": null,
+  "entry_level": false,
+  "pay_low": 70000,
+  "pay_high": 118750,
+  "skills": [
+    {
+      "skill": "SQL",
+      "need": "required",
+      "evidence": "Programming experience in Python, SQL, or comparable languages"
+    },
+    {
+      "skill": "Python",
+      "need": "required",
+      "evidence": "Programming experience in Python, SQL, or comparable languages"
+    },
+    {
+      "skill": "AI agents",
+      "need": "required",
+      "evidence": "Design and build AI agents, multi-agent workflows, and semi-autonomous systems"
+    },
+    {
+      "skill": "LLMs",
+      "need": "required",
+      "evidence": "Familiarity with modern AI tools and platforms such as large language models"
+    },
+    {
+      "skill": "AI coding tools",
+      "need": "required",
+      "evidence": "GitHub Copilot, Claude Code"
+    }
+  ]
+}
